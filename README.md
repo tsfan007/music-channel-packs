@@ -15,12 +15,12 @@ Start here — no sign-up, no payment:
 | Pack | Price | Link |
 | --- | --- | --- |
 | December Release Pack for Music Channels | US$5 | https://tsfanatic.gumroad.com/l/evnhxr |
-| 100 Music Channel Title Templates + Thumbnail Text | US$3 | https://tsfanatic.gumroad.com/l/ibfvem |
+| 100 Music Channel Title Templates + Thumbnail Text | US$5 | https://tsfanatic.gumroad.com/l/ibfvem |
 | 50 Music Channel Shorts Scripts | US$5 | https://tsfanatic.gumroad.com/l/nfyrxi |
 | Music Channel Creator Bundle | US$11 | https://tsfanatic.gumroad.com/l/ztqwoj |
 | January Music Channel Starter Pack | US$5 | https://tsfanatic.gumroad.com/l/xpbcj |
 | February Music Channel Starter Pack | US$5 | https://tsfanatic.gumroad.com/l/encivs |
-| Music Channel Description & Tag Pack | US$3 | https://tsfanatic.gumroad.com/l/bctal |
+| Music Channel Description & Tag Pack | US$5 | https://tsfanatic.gumroad.com/l/bctal |
 | March Music Channel Starter Pack | US$5 | https://tsfanatic.gumroad.com/l/uqwiqm |
 | Music Channel Thumbnail & Hook Pack | US$5 | https://tsfanatic.gumroad.com/l/lphclg |
 | Music Channel Lyric Video & Visualizer Pack | US$5 | https://tsfanatic.gumroad.com/l/pdxbgg |
