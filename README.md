@@ -1,16 +1,17 @@
 # Music Channel Packs
 
-Practical, ready-to-use packs for YouTube music channels: title templates, Shorts scripts, release plans, checklists, and more. All 41 packs below are live on Gumroad. All packs are English-only PDF downloads (quarterly packs and the Creator Bundle are delivered as ZIP files with a README).
+Practical, ready-to-use packs for YouTube music channels: title templates, Shorts scripts, release plans, checklists, and more. All 42 packs below are live on Gumroad. All packs are English-only PDF downloads (quarterly packs and the Creator Bundle are delivered as ZIP files with a README).
 
 ## Free Sample Pack
 
 Start here — no sign-up, no payment:
 
 - **[Music Channel Starter — Free Sample Pack (PDF)](music-channel-starter-free-sample.pdf)**
-- 10 title templates, 3 Shorts scripts, a 10-item upload checklist, and the full 41-pack catalog with links.
+- 10 title templates, 3 Shorts scripts, a 10-item upload checklist, and the full catalog with links.
+- Note: the sample PDF catalog is being updated to the full 42-pack list; the table below is current.
 - Free for your own channel use. Do not resell or redistribute the file.
 
-## Full Packs on Gumroad (41)
+## Full Packs on Gumroad (42)
 
 New here? Start with the Music Channel Zero-to-1000 Growth Roadmap, then pick the pack that matches your next step. Full store: https://tsfanatic.gumroad.com
 
@@ -78,6 +79,7 @@ New here? Start with the Music Channel Zero-to-1000 Growth Roadmap, then pick th
 
 | Pack | What it does | Price | Link |
 | --- | --- | --- | --- |
+| Music Distribution Starter Pack | Get your first song onto streaming services: distributor comparison, metadata and ISRC/UPC, and an 8-week release timeline. | US$5 | https://tsfanatic.gumroad.com/l/dyouvn |
 | Music Channel Waterfall Release Pack | A waterfall release schedule for singles and albums. | US$5 | https://tsfanatic.gumroad.com/l/sylugh |
 | Music Channel Album Rollout Pack | An album rollout plan from announcement to release week. | US$5 | https://tsfanatic.gumroad.com/l/wpgcm |
 | Music Channel Playlist & Curation Pack | Building and curating playlists listeners return to. | US$5 | https://tsfanatic.gumroad.com/l/rsezfv |
@@ -103,6 +105,15 @@ New here? Start with the Music Channel Zero-to-1000 Growth Roadmap, then pick th
 ## Free Tool
 
 - **[YouTube Title Generator](https://github.com/tsfan007/youtube-title-generator)** — a free single-page tool that writes video titles, descriptions, and tags for music channels.
+
+## Free Tips on Pinterest
+
+Follow **[TS Fanatic on Pinterest](https://www.pinterest.com/tsfan007/)** for short visual tutorials for music channels — title formulas, thumbnail text, upload checklists, and more. Each tutorial teaches one practical idea and links to the related pack above, so you can start with the free tip and go deeper only if you want the full templates.
+
+- **[Music Channel Tips](https://www.pinterest.com/tsfan007/music-channel-tips/)** — quick tutorials on titles, thumbnails, and publishing.
+- **[Free Resources for Music Creators](https://www.pinterest.com/tsfan007/free-resources-for-music-creators/)** — free downloads, starting with the starter sample pack.
+
+New tutorials are added over time. The pins are summary-level tips; the complete templates, scripts, and checklists stay in the packs.
 
 ## Notes
 
