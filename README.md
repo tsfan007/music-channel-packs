@@ -1,31 +1,104 @@
 # Music Channel Packs
 
-Practical, ready-to-use packs for YouTube music channels: title templates, Shorts scripts, release plans, checklists, and more. All packs are English-only PDF downloads (quarterly packs and the Creator Bundle are delivered as ZIP files with a README).
+Practical, ready-to-use packs for YouTube music channels: title templates, Shorts scripts, release plans, checklists, and more. All 41 packs below are live on Gumroad. All packs are English-only PDF downloads (quarterly packs and the Creator Bundle are delivered as ZIP files with a README).
 
 ## Free Sample Pack
 
 Start here — no sign-up, no payment:
 
 - **[Music Channel Starter — Free Sample Pack (PDF)](music-channel-starter-free-sample.pdf)**
-- 10 title templates, 3 Shorts scripts, and a 10-item upload checklist.
+- 10 title templates, 3 Shorts scripts, a 10-item upload checklist, and the full 41-pack catalog with links.
 - Free for your own channel use. Do not resell or redistribute the file.
 
-## Full Packs on Gumroad
+## Full Packs on Gumroad (41)
 
-| Pack | Price | Link |
-| --- | --- | --- |
-| December Release Pack for Music Channels | US$5 | https://tsfanatic.gumroad.com/l/evnhxr |
-| 100 Music Channel Title Templates + Thumbnail Text | US$5 | https://tsfanatic.gumroad.com/l/ibfvem |
-| 50 Music Channel Shorts Scripts | US$5 | https://tsfanatic.gumroad.com/l/nfyrxi |
-| Music Channel Creator Bundle | US$11 | https://tsfanatic.gumroad.com/l/ztqwoj |
-| January Music Channel Starter Pack | US$5 | https://tsfanatic.gumroad.com/l/xpbcj |
-| February Music Channel Starter Pack | US$5 | https://tsfanatic.gumroad.com/l/encivs |
-| Music Channel Description & Tag Pack | US$5 | https://tsfanatic.gumroad.com/l/bctal |
-| March Music Channel Starter Pack | US$5 | https://tsfanatic.gumroad.com/l/uqwiqm |
-| Music Channel Thumbnail & Hook Pack | US$5 | https://tsfanatic.gumroad.com/l/lphclg |
-| Music Channel Lyric Video & Visualizer Pack | US$5 | https://tsfanatic.gumroad.com/l/pdxbgg |
+New here? Start with the Music Channel Zero-to-1000 Growth Roadmap, then pick the pack that matches your next step. Full store: https://tsfanatic.gumroad.com
 
-More packs are on the way — monthly starter packs for every month, quarterly packs, AI prompt packs, content calendars, and more. See the full store: https://tsfanatic.gumroad.com
+### Start Here
+
+| Pack | What it does | Price | Link |
+| --- | --- | --- | --- |
+| Music Channel Zero-to-1000 Growth Roadmap | A step-by-step roadmap for a new music channel's first 1,000 subscribers. | US$5 | https://tsfanatic.gumroad.com/l/iwhegz |
+| Music Channel Creator Bundle | December Release Pack, 100 Title Templates, and 50 Shorts Scripts in one bundle. | US$11 | https://tsfanatic.gumroad.com/l/ztqwoj |
+
+### Monthly Starter Packs
+
+| Pack | What it does | Price | Link |
+| --- | --- | --- | --- |
+| December Release Pack for Music Channels | A month of release plans, titles, Shorts scripts, and a week-by-week calendar. | US$5 | https://tsfanatic.gumroad.com/l/evnhxr |
+| January Music Channel Starter Pack | A month of release plans, titles, Shorts scripts, and a week-by-week calendar. | US$5 | https://tsfanatic.gumroad.com/l/xpbcj |
+| February Music Channel Starter Pack | A month of release plans, titles, Shorts scripts, and a week-by-week calendar. | US$5 | https://tsfanatic.gumroad.com/l/encivs |
+| March Music Channel Starter Pack | A month of release plans, titles, Shorts scripts, and a week-by-week calendar. | US$5 | https://tsfanatic.gumroad.com/l/uqwiqm |
+| April Music Channel Starter Pack | A month of release plans, titles, Shorts scripts, and a week-by-week calendar. | US$5 | https://tsfanatic.gumroad.com/l/utiwir |
+| May Music Channel Starter Pack | A month of release plans, titles, Shorts scripts, and a week-by-week calendar. | US$5 | https://tsfanatic.gumroad.com/l/licecn |
+| June Music Channel Starter Pack | A month of release plans, titles, Shorts scripts, and a week-by-week calendar. | US$5 | https://tsfanatic.gumroad.com/l/vhyrkb |
+| July Music Channel Starter Pack | A month of release plans, titles, Shorts scripts, and a week-by-week calendar. | US$5 | https://tsfanatic.gumroad.com/l/ymrxun |
+| August Music Channel Starter Pack | A month of release plans, titles, Shorts scripts, and a week-by-week calendar. | US$5 | https://tsfanatic.gumroad.com/l/jsmiqx |
+| September Music Channel Starter Pack | A month of release plans, titles, Shorts scripts, and a week-by-week calendar. | US$5 | https://tsfanatic.gumroad.com/l/qoueo |
+| October Music Channel Starter Pack | A month of release plans, titles, Shorts scripts, and a week-by-week calendar. | US$5 | https://tsfanatic.gumroad.com/l/rytxp |
+| November Music Channel Starter Pack | A month of release plans, titles, Shorts scripts, and a week-by-week calendar. | US$5 | https://tsfanatic.gumroad.com/l/rpxewy |
+
+### Quarterly Packs
+
+| Pack | What it does | Price | Link |
+| --- | --- | --- | --- |
+| Q1 Music Channel Quarterly Pack | Three monthly packs plus seasonal material, delivered as a ZIP with a README. | US$12 | https://tsfanatic.gumroad.com/l/plnlbb |
+| Q2 Music Channel Quarterly Pack | Three monthly packs plus seasonal material, delivered as a ZIP with a README. | US$12 | https://tsfanatic.gumroad.com/l/iwcpj |
+| Q3 Music Channel Quarterly Pack | Three monthly packs plus seasonal material, delivered as a ZIP with a README. | US$12 | https://tsfanatic.gumroad.com/l/qxwugl |
+| Q4 Music Channel Quarterly Pack | Three monthly packs plus seasonal material, delivered as a ZIP with a README. | US$12 | https://tsfanatic.gumroad.com/l/ffhly |
+
+### Titles, Thumbnails & Discovery
+
+| Pack | What it does | Price | Link |
+| --- | --- | --- | --- |
+| 100 Music Channel Title Templates + Thumbnail Text | Fill-in title patterns with matching thumbnail text. | US$5 | https://tsfanatic.gumroad.com/l/ibfvem |
+| Music Channel Description & Tag Pack | Description and tag templates for music videos. | US$5 | https://tsfanatic.gumroad.com/l/bctal |
+| Music Channel Thumbnail & Hook Pack | Thumbnail lines and opening hooks that earn the click honestly. | US$5 | https://tsfanatic.gumroad.com/l/lphclg |
+| Music Channel SEO & Discovery Pack | Search and discovery basics for music channels. | US$5 | https://tsfanatic.gumroad.com/l/ofldjm |
+
+### Shorts & Content Planning
+
+| Pack | What it does | Price | Link |
+| --- | --- | --- | --- |
+| 50 Music Channel Shorts Scripts | Ready-to-film Shorts scripts with a scenario index. | US$5 | https://tsfanatic.gumroad.com/l/nfyrxi |
+| Music Channel Shorts Ideas Bank | 100 Shorts ideas in 10 categories to plan from. | US$3 | https://tsfanatic.gumroad.com/l/whucxb |
+| 90-Day Music Channel Content Calendar | A 90-day publishing calendar you can follow week by week. | US$5 | https://tsfanatic.gumroad.com/l/vyutiy |
+| Music Channel AI Prompt Pack | Prompts for planning titles, scripts, and channel content with AI tools. | US$5 | https://tsfanatic.gumroad.com/l/shvkeh |
+| Music Channel Upload Checklist & Launch Pack | Pre-publish checks and a launch routine for every upload. | US$5 | https://tsfanatic.gumroad.com/l/kpbit |
+
+### Lyric Video & Live
+
+| Pack | What it does | Price | Link |
+| --- | --- | --- | --- |
+| Music Channel Lyric Video & Visualizer Pack | Lyric video and visualizer plans and templates. | US$5 | https://tsfanatic.gumroad.com/l/pdxbgg |
+| Music Channel Lyric Video Production Workflow Pack | A production workflow for making lyric videos step by step. | US$5 | https://tsfanatic.gumroad.com/l/sydejt |
+| Music Channel Live Stream Pack | Planning and running live streams for a music channel. | US$5 | https://tsfanatic.gumroad.com/l/ssnum |
+
+### Releases & Playlists
+
+| Pack | What it does | Price | Link |
+| --- | --- | --- | --- |
+| Music Channel Waterfall Release Pack | A waterfall release schedule for singles and albums. | US$5 | https://tsfanatic.gumroad.com/l/sylugh |
+| Music Channel Album Rollout Pack | An album rollout plan from announcement to release week. | US$5 | https://tsfanatic.gumroad.com/l/wpgcm |
+| Music Channel Playlist & Curation Pack | Building and curating playlists listeners return to. | US$5 | https://tsfanatic.gumroad.com/l/rsezfv |
+| Music Channel Playlist Submission Pack | Pitch templates and a tracker for playlist submissions. | US$5 | https://tsfanatic.gumroad.com/l/xyvai |
+
+### Growth, Analytics & Rights
+
+| Pack | What it does | Price | Link |
+| --- | --- | --- | --- |
+| Music Channel Analytics & Growth Review Pack | A review routine for reading your channel analytics. | US$5 | https://tsfanatic.gumroad.com/l/vqvruh |
+| Music Channel Monetization Pack | Monetization thresholds and revenue basics, with 2027 rule changes. | US$5 | https://tsfanatic.gumroad.com/l/scwrr |
+| Music Channel Copyright & Content ID Pack | Copyright and Content ID basics for music channels. | US$5 | https://tsfanatic.gumroad.com/l/hgkfzd |
+
+### Audience & Outreach
+
+| Pack | What it does | Price | Link |
+| --- | --- | --- | --- |
+| Music Channel Community Post Pack | Community post ideas and templates between uploads. | US$5 | https://tsfanatic.gumroad.com/l/tjjrxs |
+| Music Channel Collaboration & Outreach Pack | Outreach emails and collaboration pitch templates. | US$5 | https://tsfanatic.gumroad.com/l/ojrybi |
+| Music Channel Press Kit Pack | A press kit structure and templates for your channel. | US$5 | https://tsfanatic.gumroad.com/l/bpizlh |
+| Music Channel Merch & Fan Support Pack | Merch and fan-support basics for small channels. | US$5 | https://tsfanatic.gumroad.com/l/gzjdua |
 
 ## Free Tool
 
