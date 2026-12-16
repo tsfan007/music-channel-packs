@@ -1,6 +1,6 @@
 # Music Channel Packs
 
-Practical, ready-to-use packs for YouTube music channels: title templates, Shorts scripts, release plans, checklists, and more. All 42 packs below are live on Gumroad. All packs are English-only PDF downloads (quarterly packs and the Creator Bundle are delivered as ZIP files with a README).
+Practical, ready-to-use packs for YouTube music channels: title templates, Shorts scripts, release plans, checklists, and more. All 46 packs below are live on Gumroad. All packs are English-only PDF downloads (quarterly packs and the Creator Bundle are delivered as ZIP files with a README).
 
 ## Free Sample Pack
 
@@ -8,10 +8,10 @@ Start here — no sign-up, no payment:
 
 - **[Music Channel Starter — Free Sample Pack (PDF)](music-channel-starter-free-sample.pdf)**
 - 10 title templates, 3 Shorts scripts, a 10-item upload checklist, and the full catalog with links.
-- Note: the sample PDF catalog is being updated to the full 42-pack list; the table below is current.
+- Note: the sample PDF catalog is being updated to the full 46-pack list; the table below is current.
 - Free for your own channel use. Do not resell or redistribute the file.
 
-## Full Packs on Gumroad (42)
+## Full Packs on Gumroad (46)
 
 New here? Start with the Music Channel Zero-to-1000 Growth Roadmap, then pick the pack that matches your next step. Full store: https://tsfanatic.gumroad.com
 
@@ -80,6 +80,7 @@ New here? Start with the Music Channel Zero-to-1000 Growth Roadmap, then pick th
 | Pack | What it does | Price | Link |
 | --- | --- | --- | --- |
 | Music Distribution Starter Pack | Get your first song onto streaming services: distributor comparison, metadata and ISRC/UPC, and an 8-week release timeline. | US$5 | https://tsfanatic.gumroad.com/l/dyouvn |
+| Cover Song Strategy Pack | Choosing, arranging, and licensing cover songs for YouTube and streaming. | US$5 | https://tsfanatic.gumroad.com/l/bbmhyx |
 | Music Channel Waterfall Release Pack | A waterfall release schedule for singles and albums. | US$5 | https://tsfanatic.gumroad.com/l/sylugh |
 | Music Channel Album Rollout Pack | An album rollout plan from announcement to release week. | US$5 | https://tsfanatic.gumroad.com/l/wpgcm |
 | Music Channel Playlist & Curation Pack | Building and curating playlists listeners return to. | US$5 | https://tsfanatic.gumroad.com/l/rsezfv |
@@ -89,6 +90,8 @@ New here? Start with the Music Channel Zero-to-1000 Growth Roadmap, then pick th
 
 | Pack | What it does | Price | Link |
 | --- | --- | --- | --- |
+| Music Channel Audit & 30-Day Fix-It Pack | A 38-item channel audit with scoring and a 30-day fix-it plan. | US$5 | https://tsfanatic.gumroad.com/l/bkocj |
+| AI Music Channel Survival Guide | Platform rules, AI disclosure, and originality workflows for AI music channels (2027 edition). | US$5 | https://tsfanatic.gumroad.com/l/ekwfsm |
 | Music Channel Analytics & Growth Review Pack | A review routine for reading your channel analytics. | US$5 | https://tsfanatic.gumroad.com/l/vqvruh |
 | Music Channel Monetization Pack | Monetization thresholds and revenue basics, with 2027 rule changes. | US$5 | https://tsfanatic.gumroad.com/l/scwrr |
 | Music Channel Copyright & Content ID Pack | Copyright and Content ID basics for music channels. | US$5 | https://tsfanatic.gumroad.com/l/hgkfzd |
@@ -97,6 +100,7 @@ New here? Start with the Music Channel Zero-to-1000 Growth Roadmap, then pick th
 
 | Pack | What it does | Price | Link |
 | --- | --- | --- | --- |
+| Fan Email List Pack | Building a fan email list with a lead magnet, welcome sequence, and release emails. | US$5 | https://tsfanatic.gumroad.com/l/zshzocu |
 | Music Channel Community Post Pack | Community post ideas and templates between uploads. | US$5 | https://tsfanatic.gumroad.com/l/tjjrxs |
 | Music Channel Collaboration & Outreach Pack | Outreach emails and collaboration pitch templates. | US$5 | https://tsfanatic.gumroad.com/l/ojrybi |
 | Music Channel Press Kit Pack | A press kit structure and templates for your channel. | US$5 | https://tsfanatic.gumroad.com/l/bpizlh |
