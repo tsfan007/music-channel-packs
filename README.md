@@ -8,7 +8,7 @@ Start here — no sign-up, no payment:
 
 - **[Music Channel Starter — Free Sample Pack (PDF)](music-channel-starter-free-sample.pdf)**
 - 10 title templates, 3 Shorts scripts, a 10-item upload checklist, and the full catalog with links.
-- Note: the sample PDF catalog is being updated to the full 46-pack list; the table below is current.
+- The sample PDF catalog lists all 46 packs with clickable Gumroad links (updated 2026-12-17).
 - Free for your own channel use. Do not resell or redistribute the file.
 
 ## Full Packs on Gumroad (46)
