@@ -1,17 +1,18 @@
 # Music Channel Packs
 
-Practical, ready-to-use packs for YouTube music channels: title templates, Shorts scripts, release plans, checklists, and more. All 46 packs below are live on Gumroad. All packs are English-only PDF downloads (quarterly packs and the Creator Bundle are delivered as ZIP files with a README).
+Practical, ready-to-use packs for YouTube music channels: title templates, Shorts scripts, release plans, checklists, and more. All 48 packs below are live on Gumroad. All packs are English-only PDF downloads (quarterly packs and the Creator Bundle are delivered as ZIP files with a README).
 
 ## Free Sample Pack
 
 Start here — no sign-up, no payment:
 
-- **[Music Channel Starter — Free Sample Pack (PDF)](music-channel-starter-free-sample.pdf)**
+- **[Get the free sample pack on Gumroad (US$0)](https://tsfanatic.gumroad.com/l/vmljfb)** — enter your email at checkout and the PDF is delivered to your inbox, with occasional practical tips for music channels. Unsubscribe anytime.
+- Or download it directly here, no sign-up: **[Music Channel Starter — Free Sample Pack (PDF)](music-channel-starter-free-sample.pdf)**
 - 10 title templates, 3 Shorts scripts, a 10-item upload checklist, and the full catalog with links.
 - The sample PDF catalog lists all 46 packs with clickable Gumroad links (updated 2026-12-17).
 - Free for your own channel use. Do not resell or redistribute the file.
 
-## Full Packs on Gumroad (46)
+## Full Packs on Gumroad (48)
 
 New here? Start with the Music Channel Zero-to-1000 Growth Roadmap, then pick the pack that matches your next step. Full store: https://tsfanatic.gumroad.com
 
@@ -91,6 +92,7 @@ New here? Start with the Music Channel Zero-to-1000 Growth Roadmap, then pick th
 | Pack | What it does | Price | Link |
 | --- | --- | --- | --- |
 | Music Channel Audit & 30-Day Fix-It Pack | A 38-item channel audit with scoring and a 30-day fix-it plan. | US$5 | https://tsfanatic.gumroad.com/l/bkocj |
+| Music Channel Health Bundle — Audit, SEO & Analytics | The Audit, SEO, and Analytics packs together with a combined 30-day workflow. Save US$4 versus buying separately. | US$11 | https://tsfanatic.gumroad.com/l/edroyg |
 | AI Music Channel Survival Guide | Platform rules, AI disclosure, and originality workflows for AI music channels (2027 edition). | US$5 | https://tsfanatic.gumroad.com/l/ekwfsm |
 | Music Channel Analytics & Growth Review Pack | A review routine for reading your channel analytics. | US$5 | https://tsfanatic.gumroad.com/l/vqvruh |
 | Music Channel Monetization Pack | Monetization thresholds and revenue basics, with 2027 rule changes. | US$5 | https://tsfanatic.gumroad.com/l/scwrr |
@@ -105,6 +107,12 @@ New here? Start with the Music Channel Zero-to-1000 Growth Roadmap, then pick th
 | Music Channel Collaboration & Outreach Pack | Outreach emails and collaboration pitch templates. | US$5 | https://tsfanatic.gumroad.com/l/ojrybi |
 | Music Channel Press Kit Pack | A press kit structure and templates for your channel. | US$5 | https://tsfanatic.gumroad.com/l/bpizlh |
 | Music Channel Merch & Fan Support Pack | Merch and fan-support basics for small channels. | US$5 | https://tsfanatic.gumroad.com/l/gzjdua |
+
+### Content Creator System
+
+| Pack | What it does | Price | Link |
+| --- | --- | --- | --- |
+| Content Creator System Pack | A complete operating system for content creators: pillars, idea bank, scheduling, production flow, data review, and CSV templates. | US$24 | https://tsfanatic.gumroad.com/l/rrvpcm |
 
 ## Free Tool
 
