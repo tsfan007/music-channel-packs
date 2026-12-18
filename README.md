@@ -1,6 +1,6 @@
 # Music Channel Packs
 
-Practical, ready-to-use packs for YouTube music channels: title templates, Shorts scripts, release plans, checklists, and more. All 48 packs below are live on Gumroad. All packs are English-only PDF downloads (quarterly packs and the Creator Bundle are delivered as ZIP files with a README).
+Practical, ready-to-use packs for YouTube music channels: title templates, Shorts scripts, release plans, checklists, and more. All 53 paid packs below, plus 2 free downloads, are live on Gumroad. All packs are English-only downloads (PDF, and some packs are delivered as ZIP files with a README and templates).
 
 ## Free Sample Pack
 
@@ -9,10 +9,11 @@ Start here — no sign-up, no payment:
 - **[Get the free sample pack on Gumroad (US$0)](https://tsfanatic.gumroad.com/l/vmljfb)** — enter your email at checkout and the PDF is delivered to your inbox, with occasional practical tips for music channels. Unsubscribe anytime.
 - Or download it directly here, no sign-up: **[Music Channel Starter — Free Sample Pack (PDF)](music-channel-starter-free-sample.pdf)**
 - 10 title templates, 3 Shorts scripts, a 10-item upload checklist, and the full catalog with links.
-- The sample PDF catalog lists all 46 packs with clickable Gumroad links (updated 2026-12-17).
+- The sample PDF catalog lists all 53 paid packs plus the free Weekly Planner, with clickable Gumroad links (updated 2026-12-18).
+- Also free: **[Content Creator Weekly Planner Printable (US$0)](https://tsfanatic.gumroad.com/l/ggdflz)** — a free 8-page printable planner: weekly plan, content calendar, idea scoring, and review.
 - Free for your own channel use. Do not resell or redistribute the file.
 
-## Full Packs on Gumroad (48)
+## Full Packs on Gumroad (53)
 
 New here? Start with the Music Channel Zero-to-1000 Growth Roadmap, then pick the pack that matches your next step. Full store: https://tsfanatic.gumroad.com
 
@@ -86,6 +87,7 @@ New here? Start with the Music Channel Zero-to-1000 Growth Roadmap, then pick th
 | Music Channel Album Rollout Pack | An album rollout plan from announcement to release week. | US$5 | https://tsfanatic.gumroad.com/l/wpgcm |
 | Music Channel Playlist & Curation Pack | Building and curating playlists listeners return to. | US$5 | https://tsfanatic.gumroad.com/l/rsezfv |
 | Music Channel Playlist Submission Pack | Pitch templates and a tracker for playlist submissions. | US$5 | https://tsfanatic.gumroad.com/l/xyvai |
+| Original MIDI Chord & Melody Starter Pack | Original MIDI chord progressions and melodies you can use in your own tracks. | US$12 | https://tsfanatic.gumroad.com/l/yxjdq |
 
 ### Growth, Analytics & Rights
 
@@ -113,6 +115,10 @@ New here? Start with the Music Channel Zero-to-1000 Growth Roadmap, then pick th
 | Pack | What it does | Price | Link |
 | --- | --- | --- | --- |
 | Content Creator System Pack | A complete operating system for content creators: pillars, idea bank, scheduling, production flow, data review, and CSV templates. | US$24 | https://tsfanatic.gumroad.com/l/rrvpcm |
+| Content Creator Prompt Pack | 60 fill-in prompts for topics, titles, scripts, social posts, and data review. | US$12 | https://tsfanatic.gumroad.com/l/afbzys |
+| Subtitle & Localization Workflow Pack | A step-by-step workflow for subtitles and localized titles/descriptions. | US$12 | https://tsfanatic.gumroad.com/l/cjimrg |
+| Creator Finance & Payout Tracker | Track income, payouts, fees, and taxes in one spreadsheet system. | US$12 | https://tsfanatic.gumroad.com/l/oghgo |
+| Creator Brand Deal Rate & Tracker Kit | Rate calculator, deal tracker, income log, and rate card templates. | US$19 | https://tsfanatic.gumroad.com/l/loxrv |
 
 ## Free Tool
 
