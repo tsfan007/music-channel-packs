@@ -1,6 +1,6 @@
 # Music Channel Packs
 
-Practical, ready-to-use packs for YouTube music channels: title templates, Shorts scripts, release plans, checklists, and more. All 73 paid packs below, plus 3 free downloads (76 in total), are live on Gumroad. All packs are English-only downloads (PDF, and some packs are delivered as ZIP files with a README and templates).
+Practical, ready-to-use packs for YouTube music channels: title templates, Shorts scripts, release plans, checklists, and more. All 73 paid packs below, plus 4 free downloads (77 in total), are live on Gumroad. All packs are English-only downloads (PDF, and some packs are delivered as ZIP files with a README and templates).
 
 ## Free Sample Pack
 
@@ -9,9 +9,10 @@ Start here — no sign-up, no payment:
 - **[Get the free sample pack on Gumroad (US$0)](https://tsfanatic.gumroad.com/l/vmljfb)** — enter your email at checkout and the PDF is delivered to your inbox, with occasional practical tips for music channels. Unsubscribe anytime.
 - Or download it directly here, no sign-up: **[Music Channel Starter — Free Sample Pack (PDF)](music-channel-starter-free-sample.pdf)**
 - 10 title templates, 3 Shorts scripts, a 10-item upload checklist, and the full catalog with links.
-- The full catalog below lists all 73 paid packs plus the 3 free downloads (76 in total), with clickable Gumroad links (updated 2026-12-23).
+- The full catalog below lists all 73 paid packs plus the 4 free downloads (77 in total), with clickable Gumroad links (updated 2026-12-24).
 - Also free: **[Content Creator Weekly Planner Printable (US$0)](https://tsfanatic.gumroad.com/l/ggdflz)** — a free 8-page printable planner: weekly plan, content calendar, idea scoring, and review.
 - Also free: **[Music Creator Skill Pack — Free Starter (US$0)](https://tsfanatic.gumroad.com/l/music-creator-free-starter)** — a free starter set of music-creator AI skills with a next-step guide to the full pack.
+- Also free: **[5 Free Creator Agent Skills (US$0+)](https://tsfanatic.gumroad.com/l/nqiufg)** — pay what you want, enter 0 to get it free. Five ready-to-use SKILL.md workflows for your AI assistant — hooks, title check, captions, weekly idea sprint, and upload QC — plus 2 templates and a worked example. The agent drafts, you approve.
 - Free for your own channel use. Do not resell or redistribute the file.
 
 ## Full Packs on Gumroad (73)
