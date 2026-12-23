@@ -1,6 +1,6 @@
 # Music Channel Packs
 
-Practical, ready-to-use packs for YouTube music channels: title templates, Shorts scripts, release plans, checklists, and more. All 73 paid packs below, plus 4 free downloads (77 in total), are live on Gumroad. All packs are English-only downloads (PDF, and some packs are delivered as ZIP files with a README and templates).
+Practical, ready-to-use packs for YouTube music channels: title templates, Shorts scripts, release plans, checklists, and more. All 81 paid packs below, plus 6 free downloads (87 in total), are live on Gumroad. All packs are English-only downloads (PDF, and some packs are delivered as ZIP files with a README and templates).
 
 ## Free Sample Pack
 
@@ -9,13 +9,15 @@ Start here — no sign-up, no payment:
 - **[Get the free sample pack on Gumroad (US$0)](https://tsfanatic.gumroad.com/l/vmljfb)** — enter your email at checkout and the PDF is delivered to your inbox, with occasional practical tips for music channels. Unsubscribe anytime.
 - Or download it directly here, no sign-up: **[Music Channel Starter — Free Sample Pack (PDF)](music-channel-starter-free-sample.pdf)**
 - 10 title templates, 3 Shorts scripts, a 10-item upload checklist, and the full catalog with links.
-- The full catalog below lists all 73 paid packs plus the 4 free downloads (77 in total), with clickable Gumroad links (updated 2026-12-24).
+- The full catalog below lists all 81 paid packs plus the 6 free downloads (87 in total), with clickable Gumroad links (updated 2026-12-24).
 - Also free: **[Content Creator Weekly Planner Printable (US$0)](https://tsfanatic.gumroad.com/l/ggdflz)** — a free 8-page printable planner: weekly plan, content calendar, idea scoring, and review.
 - Also free: **[Music Creator Skill Pack — Free Starter (US$0)](https://tsfanatic.gumroad.com/l/music-creator-free-starter)** — a free starter set of music-creator AI skills with a next-step guide to the full pack.
 - Also free: **[5 Free Creator Agent Skills (US$0+)](https://tsfanatic.gumroad.com/l/nqiufg)** — pay what you want, enter 0 to get it free. Five ready-to-use SKILL.md workflows for your AI assistant — hooks, title check, captions, weekly idea sprint, and upload QC — plus 2 templates and a worked example. The agent drafts, you approve.
+- Also free: **[Mobile Survivors HUD & Touch Controls — Free Probe (US$0+)](https://tsfanatic.gumroad.com/l/ercsti)** — pay what you want, enter 0 to get it free. Mobile HUD patterns for web games: floating joystick, skill cooldown fans, radar, portrait/landscape-safe layout, playable demo and checklist. Free probe.
+- Also free: **[AI Video Publish-Safe Kit (Free) (US$0+)](https://tsfanatic.gumroad.com/l/dqlsye)** — pay what you want, enter 0 to get it free. Know whether to tick AI use, record your licences, and run the interchangeability check — in about 10 minutes per upload.
 - Free for your own channel use. Do not resell or redistribute the file.
 
-## Full Packs on Gumroad (73)
+## Full Packs on Gumroad (81)
 
 New here? Start with the Music Channel Zero-to-1000 Growth Roadmap, then pick the pack that matches your next step. Full store: https://tsfanatic.gumroad.com
 
@@ -146,6 +148,14 @@ New here? Start with the Music Channel Zero-to-1000 Growth Roadmap, then pick th
 | AI Editing Skill Pack | Brief, cut, and check AI-assisted edits: rough-cut brief, silence and filler cut list, B-roll plan, caption timing, and export-preset skills. | US$19 | https://tsfanatic.gumroad.com/l/uqbtvw |
 | Faceless Packaging Diagnostic | Diagnose faceless-channel packaging with a CTR and retention matrix, thumbnail shrink test, first-30-seconds hook check, and a fix-order planner. | US$17 | https://tsfanatic.gumroad.com/l/slopto |
 | Indie Rights Documentation Kit | Document indie music rights: split sheets, sample-clearance log, collaborator confirmations, rights inventory, and registration checklists. | US$19 | https://tsfanatic.gumroad.com/l/akxhl |
+| Course Launch QC OS | Scored GO / NO-GO gate for a finished course: promise audit, lesson QC, fresh-account purchase test, checkout consistency, launch-week triage. | US$34 | https://tsfanatic.gumroad.com/l/eatwb |
+| Retainer Guard Kit for Solo Freelancers | Usage reports, rollover caps, pre-approved overage, pause/resume, 60/30/7 renewals and rate reviews — the monthly guardrails retainers need. | US$29 | https://tsfanatic.gumroad.com/l/hectiv |
+| Slot Saver OS | No-show, deposit & waitlist-fill system for appointment-based solo businesses: deposit ladder, confirm-or-release reminders, waitlist claim window, slot tracker. | US$29 | https://tsfanatic.gumroad.com/l/exhjxg |
+| ACX Chapter Gate Kit | Measure every chapter against ACX's published numbers - RMS, peak, noise floor, room tone, format - before ACX does. Offline, no upload, PASS/FAIL evidence reports. | US$24 | https://tsfanatic.gumroad.com/l/mgxgrs |
+| Affiliate Link Disclosure & Payout Reconciliation OS | Every affiliate link disclosed, alive, and paid. No subscription dashboard. | US$24 | https://tsfanatic.gumroad.com/l/uixru |
+| Anti-AI-Slop Editor Skill Pack for Music Creators | 8 editor skills to de-slop AI drafts for music creators: slop scan, specificity score, voice match, and a PASS / POLISH / BLOCKED publish gate. | US$19 | https://tsfanatic.gumroad.com/l/gdvfxj |
+| AI Video Character Consistency Kit | Keep the same character across every AI video scene: 8 skills, 19-field character bible with offline checker, turnaround sheets, formula drift tracker. | US$19 | https://tsfanatic.gumroad.com/l/nasngq |
+| Music Video Storyboard & Shot List Skill Pack | Plan every music-video shot first: song-structure storyboard, beat-mapped shot list, coverage plan, prompt brief per shot, BLOCKED/PASS gate. | US$19 | https://tsfanatic.gumroad.com/l/qotei |
 
 ## Free Tool
 
