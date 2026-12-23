@@ -1,6 +1,6 @@
 # Music Channel Packs
 
-Practical, ready-to-use packs for YouTube music channels: title templates, Shorts scripts, release plans, checklists, and more. All 54 paid packs below, plus 2 free downloads, are live on Gumroad. All packs are English-only downloads (PDF, and some packs are delivered as ZIP files with a README and templates).
+Practical, ready-to-use packs for YouTube music channels: title templates, Shorts scripts, release plans, checklists, and more. All 73 paid packs below, plus 3 free downloads (76 in total), are live on Gumroad. All packs are English-only downloads (PDF, and some packs are delivered as ZIP files with a README and templates).
 
 ## Free Sample Pack
 
@@ -9,11 +9,12 @@ Start here — no sign-up, no payment:
 - **[Get the free sample pack on Gumroad (US$0)](https://tsfanatic.gumroad.com/l/vmljfb)** — enter your email at checkout and the PDF is delivered to your inbox, with occasional practical tips for music channels. Unsubscribe anytime.
 - Or download it directly here, no sign-up: **[Music Channel Starter — Free Sample Pack (PDF)](music-channel-starter-free-sample.pdf)**
 - 10 title templates, 3 Shorts scripts, a 10-item upload checklist, and the full catalog with links.
-- The sample PDF catalog lists all 54 paid packs plus the free Weekly Planner, with clickable Gumroad links (updated 2026-12-19).
+- The full catalog below lists all 73 paid packs plus the 3 free downloads (76 in total), with clickable Gumroad links (updated 2026-12-23).
 - Also free: **[Content Creator Weekly Planner Printable (US$0)](https://tsfanatic.gumroad.com/l/ggdflz)** — a free 8-page printable planner: weekly plan, content calendar, idea scoring, and review.
+- Also free: **[Music Creator Skill Pack — Free Starter (US$0)](https://tsfanatic.gumroad.com/l/music-creator-free-starter)** — a free starter set of music-creator AI skills with a next-step guide to the full pack.
 - Free for your own channel use. Do not resell or redistribute the file.
 
-## Full Packs on Gumroad (54)
+## Full Packs on Gumroad (73)
 
 New here? Start with the Music Channel Zero-to-1000 Growth Roadmap, then pick the pack that matches your next step. Full store: https://tsfanatic.gumroad.com
 
@@ -87,6 +88,7 @@ New here? Start with the Music Channel Zero-to-1000 Growth Roadmap, then pick th
 | Music Channel Album Rollout Pack | An album rollout plan from announcement to release week. | US$5 | https://tsfanatic.gumroad.com/l/wpgcm |
 | Music Channel Playlist & Curation Pack | Building and curating playlists listeners return to. | US$5 | https://tsfanatic.gumroad.com/l/rsezfv |
 | Music Channel Playlist Submission Pack | Pitch templates and a tracker for playlist submissions. | US$5 | https://tsfanatic.gumroad.com/l/xyvai |
+| Single Release Promo Kit | A T-14 to T+14 single-release promo calendar with 23 scheduled jobs, post and short-video scripts, pitch templates, and a tracker. | US$12 | https://tsfanatic.gumroad.com/l/wxnadd |
 | Original MIDI Chord & Melody Starter Pack | Original MIDI chord progressions and melodies you can use in your own tracks. | US$12 | https://tsfanatic.gumroad.com/l/yxjdq |
 
 ### Growth, Analytics & Rights
@@ -120,6 +122,29 @@ New here? Start with the Music Channel Zero-to-1000 Growth Roadmap, then pick th
 | Creator Finance & Payout Tracker | Track income, payouts, fees, and taxes in one spreadsheet system. | US$12 | https://tsfanatic.gumroad.com/l/oghgo |
 | Creator Brand Deal Rate & Tracker Kit | Rate calculator, deal tracker, income log, and rate card templates. | US$19 | https://tsfanatic.gumroad.com/l/loxrv |
 | One Long Video to 14-Day Content Kit | Turn one long video into 12 platform-native posts plus 2 rest/review days, with a guide and planner workbook. | US$17 | https://tsfanatic.gumroad.com/l/vsagtw |
+
+### Skill, Agent & QC Packs (New)
+
+| Pack | What it does | Price | Link |
+| --- | --- | --- | --- |
+| Indie Gig Settlement & Merch Kit | Settlement workbook, merch sheet, break-even and pay-split worksheets for indie gigs. | US$19 | https://tsfanatic.gumroad.com/l/jqvsis |
+| Music Creator Skill Pack | Songwriting and music-creator AI skill workflows with templates and a worked example. | US$15 | https://tsfanatic.gumroad.com/l/music-creator-skill-pack |
+| Gumroad Seller Ops Skill Pack | Run your store on evidence: pricing, listing and store-operations workflows. | US$24 | https://tsfanatic.gumroad.com/l/gumroad-seller-ops-skill-pack |
+| Sync-Ready Catalog Kit | Catalog metadata and readiness checks for sync licensing pitches. | US$19 | https://tsfanatic.gumroad.com/l/sync-ready-catalog-kit |
+| AI Agent Mutual-Review & Handoff Pack | Mutual review, handoff briefs, self-scoring and approval gates for AI-agent teams. | US$19 | https://tsfanatic.gumroad.com/l/ai-agent-mutual-review-handoff-pack |
+| Threads-to-Store 14-Day Kit for Music Creators | 28 post templates, reply scripts and a 14-day Threads-to-store plan with UTM log. | US$15 | https://tsfanatic.gumroad.com/l/threads-to-store-14-day-kit |
+| Creator Agent Skills Pack | 15 AI workflows for solo creators, with guide, tracker, templates and examples. | US$19 | https://tsfanatic.gumroad.com/l/creator-agent-skills-pack |
+| Creator Release QC Skill Pack | 10 QC skills that check your release before it ships, with blocking-vs-polish verdicts. | US$29 | https://tsfanatic.gumroad.com/l/creator-release-qc-skill-pack |
+| Caption QA Skill Pack for Video Creators | Offline SRT/VTT caption audit and safe-fix tool with 8 skills and 9 unit tests. | US$19 | https://tsfanatic.gumroad.com/l/caption-qa-skill-pack |
+| Creator Visual QC Skill Pack | Carousel, Pinterest pin and thumbnail checks for AI agents before you publish. | US$19 | https://tsfanatic.gumroad.com/l/creator-visual-qc-skill-pack |
+| Creator Experiment Log Pack | Log packaging and content experiments with hypothesis, small-sample and weekly-review skills, a tracker, and decision templates. | US$17 | https://tsfanatic.gumroad.com/l/ussknv |
+| Creator Agent 30-Day Sprint | A 30-day plan to build a daily AI-agent habit, with a sprint calendar, daily brief, QC triage, and handoff-audit skills. | US$19 | https://tsfanatic.gumroad.com/l/yojop |
+| Creator Audio QC Skill Pack | Check audio before upload: loudness, clipping, noise floor, ducking, and phase skills, plus an audio-QC tool with tests. | US$19 | https://tsfanatic.gumroad.com/l/ixnxon |
+| Creator Back-Catalogue Refresh QC Skill Pack | Audit your back catalogue for stale claims and link or disclosure issues, score refresh priority, and retire safely, with inventory templates and a checker tool. | US$17 | https://tsfanatic.gumroad.com/l/wlvvqr |
+| AI Music Disclosure & Human-Contribution Evidence Kit | Classify AI use in your music, write disclosure copy, and keep a human-contribution evidence ledger with distributor and release-gate checklists. | US$19 | https://tsfanatic.gumroad.com/l/rsleix |
+| AI Editing Skill Pack | Brief, cut, and check AI-assisted edits: rough-cut brief, silence and filler cut list, B-roll plan, caption timing, and export-preset skills. | US$19 | https://tsfanatic.gumroad.com/l/uqbtvw |
+| Faceless Packaging Diagnostic | Diagnose faceless-channel packaging with a CTR and retention matrix, thumbnail shrink test, first-30-seconds hook check, and a fix-order planner. | US$17 | https://tsfanatic.gumroad.com/l/slopto |
+| Indie Rights Documentation Kit | Document indie music rights: split sheets, sample-clearance log, collaborator confirmations, rights inventory, and registration checklists. | US$19 | https://tsfanatic.gumroad.com/l/akxhl |
 
 ## Free Tool
 
