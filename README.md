@@ -1,6 +1,6 @@
 # Music Channel Packs
 
-Practical, ready-to-use packs for YouTube music channels: title templates, Shorts scripts, release plans, checklists, and more. All 81 paid packs below, plus 6 free downloads (87 in total), are live on Gumroad. All packs are English-only downloads (PDF, and some packs are delivered as ZIP files with a README and templates).
+Practical, ready-to-use packs for YouTube music channels: title templates, Shorts scripts, release plans, checklists, and more. All 91 paid packs below, plus 6 free downloads (97 in total), are live on Gumroad. All packs are English-only downloads (PDF, and some packs are delivered as ZIP files with a README and templates).
 
 ## Free Sample Pack
 
@@ -9,7 +9,7 @@ Start here — no sign-up, no payment:
 - **[Get the free sample pack on Gumroad (US$0)](https://tsfanatic.gumroad.com/l/vmljfb)** — enter your email at checkout and the PDF is delivered to your inbox, with occasional practical tips for music channels. Unsubscribe anytime.
 - Or download it directly here, no sign-up: **[Music Channel Starter — Free Sample Pack (PDF)](music-channel-starter-free-sample.pdf)**
 - 10 title templates, 3 Shorts scripts, a 10-item upload checklist, and the full catalog with links.
-- The full catalog below lists all 81 paid packs plus the 6 free downloads (87 in total), with clickable Gumroad links (updated 2026-12-24).
+- The full catalog below lists all 91 paid packs plus the 6 free downloads (97 in total), with clickable Gumroad links (updated 2026-12-25).
 - Also free: **[Content Creator Weekly Planner Printable (US$0)](https://tsfanatic.gumroad.com/l/ggdflz)** — a free 8-page printable planner: weekly plan, content calendar, idea scoring, and review.
 - Also free: **[Music Creator Skill Pack — Free Starter (US$0)](https://tsfanatic.gumroad.com/l/music-creator-free-starter)** — a free starter set of music-creator AI skills with a next-step guide to the full pack.
 - Also free: **[5 Free Creator Agent Skills (US$0+)](https://tsfanatic.gumroad.com/l/nqiufg)** — pay what you want, enter 0 to get it free. Five ready-to-use SKILL.md workflows for your AI assistant — hooks, title check, captions, weekly idea sprint, and upload QC — plus 2 templates and a worked example. The agent drafts, you approve.
@@ -17,7 +17,7 @@ Start here — no sign-up, no payment:
 - Also free: **[AI Video Publish-Safe Kit (Free) (US$0+)](https://tsfanatic.gumroad.com/l/dqlsye)** — pay what you want, enter 0 to get it free. Know whether to tick AI use, record your licences, and run the interchangeability check — in about 10 minutes per upload.
 - Free for your own channel use. Do not resell or redistribute the file.
 
-## Full Packs on Gumroad (81)
+## Full Packs on Gumroad (91)
 
 New here? Start with the Music Channel Zero-to-1000 Growth Roadmap, then pick the pack that matches your next step. Full store: https://tsfanatic.gumroad.com
 
@@ -156,6 +156,16 @@ New here? Start with the Music Channel Zero-to-1000 Growth Roadmap, then pick th
 | Anti-AI-Slop Editor Skill Pack for Music Creators | 8 editor skills to de-slop AI drafts for music creators: slop scan, specificity score, voice match, and a PASS / POLISH / BLOCKED publish gate. | US$19 | https://tsfanatic.gumroad.com/l/gdvfxj |
 | AI Video Character Consistency Kit | Keep the same character across every AI video scene: 8 skills, 19-field character bible with offline checker, turnaround sheets, formula drift tracker. | US$19 | https://tsfanatic.gumroad.com/l/nasngq |
 | Music Video Storyboard & Shot List Skill Pack | Plan every music-video shot first: song-structure storyboard, beat-mapped shot list, coverage plan, prompt brief per shot, BLOCKED/PASS gate. | US$19 | https://tsfanatic.gumroad.com/l/qotei |
+| Sample Pack Seller Licence & Metadata QC Kit | Licence terms and metadata checks for selling sample packs: file naming, tags, and a pre-listing QC pass. | US$19 | https://tsfanatic.gumroad.com/l/ehhth |
+| Karaoke Lyric Sync QC Pack | Check LRC/SRT lyric timing against the track with a sync QC workflow, skills, and tracker. | US$19 | https://tsfanatic.gumroad.com/l/rurjcg |
+| B-Roll Bank for Solo Creators | Plan and organise a reusable B-roll library for solo creators, with shot lists and reuse tracking. | US$19 | https://tsfanatic.gumroad.com/l/nqggpm |
+| AI Character Consistency & Turnaround Asset QC Pack | QC checks for character consistency and turnaround asset sets before production use. | US$19 | https://tsfanatic.gumroad.com/l/uwcpo |
+| Seamless Loop Seam-Check & Repair Kit | Find and repair audible seams in loops with a seam-check workflow and repair checklist. | US$17 | https://tsfanatic.gumroad.com/l/glubpt |
+| Creator Backup & Restore-Test Kit | Back up creator files and test that restores actually work, with a schedule and log. | US$17 | https://tsfanatic.gumroad.com/l/floqd |
+| Suno Prompt Workflow Skill Pack for Music Creators | A repeatable prompt workflow for Suno music generation: brief, variants, and selection notes. | US$15 | https://tsfanatic.gumroad.com/l/rncmgc |
+| Creator Agent Security Audit Kit | Audit your AI-agent setup for permissions, secrets handling, and risky automations. | US$19 | https://tsfanatic.gumroad.com/l/wrxyeo |
+| Creator Community Moderation & Fan Safety Playbook | Moderation rules, escalation steps, and fan-safety routines for creator communities. | US$17 | https://tsfanatic.gumroad.com/l/snqies |
+| Independent Tutor Progress Report & Renewal Kit | Diagnostic intake, skill-gap map, parent progress reports, homework and package renewal tracking for independent tutors. | US$24 | https://tsfanatic.gumroad.com/l/xtjynj |
 
 ## Free Tool
 
