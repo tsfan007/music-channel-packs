@@ -1,6 +1,6 @@
 # Music Channel Packs
 
-Practical, ready-to-use packs for YouTube music channels: title templates, Shorts scripts, release plans, checklists, and more. All 91 paid packs below, plus 6 free downloads (97 in total), are live on Gumroad. All packs are English-only downloads (PDF, and some packs are delivered as ZIP files with a README and templates).
+Practical, ready-to-use packs for YouTube music channels: title templates, Shorts scripts, release plans, checklists, and more. All 99 paid packs below, plus 8 free downloads (107 in total), are live on Gumroad. All packs are English-only downloads (PDF, and some packs are delivered as ZIP files with a README and templates).
 
 ## Free Sample Pack
 
@@ -9,15 +9,17 @@ Start here — no sign-up, no payment:
 - **[Get the free sample pack on Gumroad (US$0)](https://tsfanatic.gumroad.com/l/vmljfb)** — enter your email at checkout and the PDF is delivered to your inbox, with occasional practical tips for music channels. Unsubscribe anytime.
 - Or download it directly here, no sign-up: **[Music Channel Starter — Free Sample Pack (PDF)](music-channel-starter-free-sample.pdf)**
 - 10 title templates, 3 Shorts scripts, a 10-item upload checklist, and the full catalog with links.
-- The full catalog below lists all 91 paid packs plus the 6 free downloads (97 in total), with clickable Gumroad links (updated 2026-12-25).
+- The full catalog below lists all 99 paid packs plus the 8 free downloads (107 in total), with clickable Gumroad links (updated 2026-12-26).
 - Also free: **[Content Creator Weekly Planner Printable (US$0)](https://tsfanatic.gumroad.com/l/ggdflz)** — a free 8-page printable planner: weekly plan, content calendar, idea scoring, and review.
 - Also free: **[Music Creator Skill Pack — Free Starter (US$0)](https://tsfanatic.gumroad.com/l/music-creator-free-starter)** — a free starter set of music-creator AI skills with a next-step guide to the full pack.
 - Also free: **[5 Free Creator Agent Skills (US$0+)](https://tsfanatic.gumroad.com/l/nqiufg)** — pay what you want, enter 0 to get it free. Five ready-to-use SKILL.md workflows for your AI assistant — hooks, title check, captions, weekly idea sprint, and upload QC — plus 2 templates and a worked example. The agent drafts, you approve.
 - Also free: **[Mobile Survivors HUD & Touch Controls — Free Probe (US$0+)](https://tsfanatic.gumroad.com/l/ercsti)** — pay what you want, enter 0 to get it free. Mobile HUD patterns for web games: floating joystick, skill cooldown fans, radar, portrait/landscape-safe layout, playable demo and checklist. Free probe.
 - Also free: **[AI Video Publish-Safe Kit (Free) (US$0+)](https://tsfanatic.gumroad.com/l/dqlsye)** — pay what you want, enter 0 to get it free. Know whether to tick AI use, record your licences, and run the interchangeability check — in about 10 minutes per upload.
+- Also free: **[P99 Margin Guard for AI Micro-SaaS (US$0+)](https://tsfanatic.gumroad.com/l/tzmzhn)** — pay what you want, enter 0 to get it free. A free worksheet for checking margin risk on AI micro-SaaS pricing.
+- Also free: **[Fixed-Fee Scope-to-Cash Worksheet (US$0+)](https://tsfanatic.gumroad.com/l/whtnmb)** — pay what you want, enter 0 to get it free. A free worksheet for scoping fixed-fee work and tracking it through to payment.
 - Free for your own channel use. Do not resell or redistribute the file.
 
-## Full Packs on Gumroad (91)
+## Full Packs on Gumroad (99)
 
 New here? Start with the Music Channel Zero-to-1000 Growth Roadmap, then pick the pack that matches your next step. Full store: https://tsfanatic.gumroad.com
 
@@ -166,6 +168,15 @@ New here? Start with the Music Channel Zero-to-1000 Growth Roadmap, then pick th
 | Creator Agent Security Audit Kit | Audit your AI-agent setup for permissions, secrets handling, and risky automations. | US$19 | https://tsfanatic.gumroad.com/l/wrxyeo |
 | Creator Community Moderation & Fan Safety Playbook | Moderation rules, escalation steps, and fan-safety routines for creator communities. | US$17 | https://tsfanatic.gumroad.com/l/snqies |
 | Independent Tutor Progress Report & Renewal Kit | Diagnostic intake, skill-gap map, parent progress reports, homework and package renewal tracking for independent tutors. | US$24 | https://tsfanatic.gumroad.com/l/xtjynj |
+
+| Proof Bank: Case-Study & Permissioned Testimonial Kit | Case-study and permissioned testimonial kit for freelancers and creators. | US$29 | https://tsfanatic.gumroad.com/l/pejyuf |
+| Creator Offer & Pricing Page QC Kit | Audit the offer, price and page when you get views but no sales: guide, tracker, and 8 agent skills. | US$29 | https://tsfanatic.gumroad.com/l/tnkbxbs |
+| Collab Split & Credit Ledger OS | Contribution scoring, one-page agreement and payout reconciliation for creators. | US$24 | https://tsfanatic.gumroad.com/l/fiqhco |
+| Newsletter Ops for Video Creators | Welcome sequence, issue frameworks, list hygiene and sponsor slots. | US$24 | https://tsfanatic.gumroad.com/l/ictknp |
+| Etsy / Shopify Photo QC + Listing Copy Kit | Photo QC and listing-copy checks for Etsy and Shopify sellers. | US$19 | https://tsfanatic.gumroad.com/l/urstpu |
+| Livestream & Premiere Run-of-Show QC Skill Pack | Run-of-show QC skills for livestreams and premieres. | US$19 | https://tsfanatic.gumroad.com/l/cnhzri |
+| AI Micro-Drama Continuity Pack | Continuity tracking pack for AI micro-drama production. | US$19 | https://tsfanatic.gumroad.com/l/pafnds |
+| Series Engine | 12 repeatable short-form series formats plus a 90-episode planner for TikTok / Reels / Shorts. | US$19 | https://tsfanatic.gumroad.com/l/jhqlzu |
 
 ## Free Tool
 
